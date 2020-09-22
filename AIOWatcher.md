@@ -8,7 +8,7 @@
     <img alt="GitHub code size in bytes" src="https://img.shields.io/github/languages/code-size/py-paulo/aiowatcher">
     <img alt="PyPI" src="https://img.shields.io/pypi/v/aiowatcher">
     <img alt="PyPI - Wheel" src="https://img.shields.io/pypi/wheel/aiowatcher">
-    <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/py-paulo/aiowatcher">
+    <img alt="PyPI - Python Version" src="https://img.shields.io/pypi/pyversions/aiowatcher">
     <br>
     <img alt="GitHub Workflow Status (event)" src="https://img.shields.io/github/workflow/status/py-paulo/aiowatcher/Python%20package">
 </p>
